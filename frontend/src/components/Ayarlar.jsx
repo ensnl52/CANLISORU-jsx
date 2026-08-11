@@ -13,7 +13,7 @@ return(
 
         <div className="text-center mb-4">
           <h1 className="fw-bold">
-            ⚙️ Ayarlar
+            Ayarlar
           </h1>
 
           <p className="text-muted">
